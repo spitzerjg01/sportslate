@@ -1,0 +1,93 @@
+/* Full screen */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  font-family: 'Bebas Neue', 'Arial Black', sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Container */
+#ticker-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  color: #fff;
+}
+
+/* Dash – perfectly centered */
+.vs {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 15vw;
+  font-weight: bold;
+  z-index: 1;
+}
+
+/* Away team – anchored left with fixed width */
+#away-team-block {
+  position: absolute;
+  left: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 40%; /* fixed width prevents hopping */
+  text-align: center;
+}
+
+/* Home team – anchored right with fixed width */
+#home-team-block {
+  position: absolute;
+  right: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 40%; /* fixed width prevents hopping */
+  text-align: center;
+}
+
+/* Team logo – bigger */
+.team img {
+  height: 28vh; /* increase from 20vh to 28vh */
+  width: auto;
+  margin-bottom: 1vh;
+}
+
+/* Team name */
+.team span:nth-child(2) {
+  font-size: 8vw;
+  font-weight: bold;
+  margin-bottom: 1vh;
+  display: block;
+  white-space: nowrap; /* prevents wrapping */
+}
+
+/* Score */
+.team span:nth-child(3) {
+  font-size: 20vw;
+  font-weight: bold;
+  line-height: 1;
+  display: block;
+  width: 100%;        /* keep score in the same box */
+  text-align: center; /* center digits within box */
+}
+
+/* Status (quarter/time) */
+.status {
+  position: absolute;
+  bottom: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 5vw;
+  font-weight: bold;
+  text-align: center;
+}
